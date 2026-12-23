@@ -1,13 +1,13 @@
 {
     "contractVersion": "1.7",
-    "generatedAt": "2026-11-12T01:39:38.429669+00:00",
+    "generatedAt": "2026-12-23T01:52:51.342414+00:00",
     "generator": {
         "name": "OpenLLMWorks Hardware Publisher",
         "version": "0.6.3"
     },
     "summary": {
-        "gpuVariants": 15,
-        "benchmarkResults": 18
+        "gpuVariants": 16,
+        "benchmarkResults": 19
     },
     "hardware": [
         {
@@ -58,6 +58,59 @@
                     "memoryGb": 32,
                     "vramGib": 12.0,
                     "driverVersion": "32.0.21045.16010",
+                    "cudaUmdVersion": "",
+                    "nvidiaSmiVersion": ""
+                }
+            ]
+        },
+        {
+            "variantId": "radeon-rx-560-series-4gb",
+            "gpuVendor": "AMD",
+            "gpuModel": "Radeon RX 560 Series",
+            "gpuIdentity": {
+                "vendor": "AMD",
+                "model": "Radeon RX 560 Series",
+                "vramGib": 4.0,
+                "formFactor": "Unknown"
+            },
+            "submissionCount": 1,
+            "performanceByBackend": {
+                "Vulkan": {
+                    "submissionCount": 1,
+                    "averagePp512": 97.07,
+                    "averageTg128": 15.7,
+                    "bestPp512": 97.07,
+                    "worstPp512": 97.07
+                }
+            },
+            "performance": {
+                "averagePp512": 97.07,
+                "averageTg128": 15.7,
+                "bestPp512": 97.07,
+                "worstPp512": 97.07
+            },
+            "system": {
+                "averageMemoryGb": 16.0,
+                "memoryConfigurationsGb": [
+                    16
+                ],
+                "averageVramGib": 4.0,
+                "operatingSystems": [
+                    "Windows 11 Pro 25H2"
+                ]
+            },
+            "benchmarkResults": [
+                {
+                    "backend": "Vulkan",
+                    "resultId": "result_5f7844cd5632969a",
+                    "submissionName": "Bench-001-Radeon-RX-560-Series-20261222-183620",
+                    "cpuModel": "Intel(R) Core(TM) i5-8600K CPU @ 3.60GHz",
+                    "pp512": 97.07,
+                    "tg128": 15.7,
+                    "operatingSystem": "Windows 11 Pro 25H2",
+                    "memoryGb": 16,
+                    "vramGib": 4.0,
+                    "driverVersion": "31.0.21925.1001",
                     "cudaUmdVersion": "",
                     "nvidiaSmiVersion": ""
                 }

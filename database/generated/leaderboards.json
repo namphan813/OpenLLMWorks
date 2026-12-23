@@ -1,20 +1,20 @@
 {
     "contractVersion": "1.0",
-    "generatedAt": "2026-11-12T01:39:38.431042+00:00",
+    "generatedAt": "2026-12-23T01:52:51.344186+00:00",
     "generator": {
         "name": "OpenLLMWorks Leaderboard Publisher",
         "version": "0.2.1"
     },
     "summary": {
-        "gpuVariants": 15,
-        "pp512Ranked": 15,
-        "tg128Ranked": 15
+        "gpuVariants": 16,
+        "pp512Ranked": 16,
+        "tg128Ranked": 16
     },
     "leaderboards": {
         "pp512": {
-            "totalRanked": 15,
+            "totalRanked": 16,
             "bestValue": 7850.45,
-            "worstValue": 125.14,
+            "worstValue": 97.07,
             "entries": [
                 {
                     "rank": 1,
@@ -225,11 +225,25 @@
                     },
                     "submissionCount": 1,
                     "value": 125.14
+                },
+                {
+                    "rank": 16,
+                    "variantId": "radeon-rx-560-series-4gb",
+                    "gpuVendor": "AMD",
+                    "gpuModel": "Radeon RX 560 Series",
+                    "gpuIdentity": {
+                        "vendor": "AMD",
+                        "model": "Radeon RX 560 Series",
+                        "vramGiB": 4.0,
+                        "formFactor": "Unknown"
+                    },
+                    "submissionCount": 1,
+                    "value": 97.07
                 }
             ]
         },
         "tg128": {
-            "totalRanked": 15,
+            "totalRanked": 16,
             "bestValue": 148.35,
             "worstValue": 3.99,
             "entries": [
@@ -417,6 +431,20 @@
                 },
                 {
                     "rank": 14,
+                    "variantId": "radeon-rx-560-series-4gb",
+                    "gpuVendor": "AMD",
+                    "gpuModel": "Radeon RX 560 Series",
+                    "gpuIdentity": {
+                        "vendor": "AMD",
+                        "model": "Radeon RX 560 Series",
+                        "vramGiB": 4.0,
+                        "formFactor": "Unknown"
+                    },
+                    "submissionCount": 1,
+                    "value": 15.7
+                },
+                {
+                    "rank": 15,
                     "variantId": "quadro-p1000-4gb",
                     "gpuVendor": "NVIDIA",
                     "gpuModel": "Quadro P1000",
@@ -430,7 +458,7 @@
                     "value": 13.99
                 },
                 {
-                    "rank": 15,
+                    "rank": 16,
                     "variantId": "nvidia-geforce-gtx-1050-2gb",
                     "gpuVendor": "NVIDIA",
                     "gpuModel": "NVIDIA GeForce GTX 1050",
@@ -448,9 +476,9 @@
     },
     "leaderboardsOverall": {
         "pp512": {
-            "totalRanked": 15,
+            "totalRanked": 16,
             "bestValue": 7850.45,
-            "worstValue": 125.14,
+            "worstValue": 97.07,
             "entries": [
                 {
                     "rank": 1,
@@ -676,11 +704,26 @@
                     "submissionCount": 1,
                     "value": 125.14,
                     "backend": "CUDA"
+                },
+                {
+                    "rank": 16,
+                    "variantId": "radeon-rx-560-series-4gb",
+                    "gpuVendor": "AMD",
+                    "gpuModel": "Radeon RX 560 Series",
+                    "gpuIdentity": {
+                        "vendor": "AMD",
+                        "model": "Radeon RX 560 Series",
+                        "vramGiB": 4.0,
+                        "formFactor": "Unknown"
+                    },
+                    "submissionCount": 1,
+                    "value": 97.07,
+                    "backend": "Vulkan"
                 }
             ]
         },
         "tg128": {
-            "totalRanked": 15,
+            "totalRanked": 16,
             "bestValue": 148.35,
             "worstValue": 3.99,
             "entries": [
@@ -881,6 +924,21 @@
                 },
                 {
                     "rank": 14,
+                    "variantId": "radeon-rx-560-series-4gb",
+                    "gpuVendor": "AMD",
+                    "gpuModel": "Radeon RX 560 Series",
+                    "gpuIdentity": {
+                        "vendor": "AMD",
+                        "model": "Radeon RX 560 Series",
+                        "vramGiB": 4.0,
+                        "formFactor": "Unknown"
+                    },
+                    "submissionCount": 1,
+                    "value": 15.7,
+                    "backend": "Vulkan"
+                },
+                {
+                    "rank": 15,
                     "variantId": "quadro-p1000-4gb",
                     "gpuVendor": "NVIDIA",
                     "gpuModel": "Quadro P1000",
@@ -895,7 +953,7 @@
                     "backend": "CUDA"
                 },
                 {
-                    "rank": 15,
+                    "rank": 16,
                     "variantId": "nvidia-geforce-gtx-1050-2gb",
                     "gpuVendor": "NVIDIA",
                     "gpuModel": "NVIDIA GeForce GTX 1050",
@@ -1351,9 +1409,9 @@
         },
         "Vulkan": {
             "pp512": {
-                "totalRanked": 1,
+                "totalRanked": 2,
                 "bestValue": 1117.87,
-                "worstValue": 1117.87,
+                "worstValue": 97.07,
                 "entries": [
                     {
                         "rank": 1,
@@ -1369,13 +1427,28 @@
                         "submissionCount": 1,
                         "value": 1117.87,
                         "backend": "Vulkan"
+                    },
+                    {
+                        "rank": 2,
+                        "variantId": "radeon-rx-560-series-4gb",
+                        "gpuVendor": "AMD",
+                        "gpuModel": "Radeon RX 560 Series",
+                        "gpuIdentity": {
+                            "vendor": "AMD",
+                            "model": "Radeon RX 560 Series",
+                            "vramGiB": 4.0,
+                            "formFactor": "Unknown"
+                        },
+                        "submissionCount": 1,
+                        "value": 97.07,
+                        "backend": "Vulkan"
                     }
                 ]
             },
             "tg128": {
-                "totalRanked": 1,
+                "totalRanked": 2,
                 "bestValue": 113.34,
-                "worstValue": 113.34,
+                "worstValue": 15.7,
                 "entries": [
                     {
                         "rank": 1,
@@ -1390,6 +1463,21 @@
                         },
                         "submissionCount": 1,
                         "value": 113.34,
+                        "backend": "Vulkan"
+                    },
+                    {
+                        "rank": 2,
+                        "variantId": "radeon-rx-560-series-4gb",
+                        "gpuVendor": "AMD",
+                        "gpuModel": "Radeon RX 560 Series",
+                        "gpuIdentity": {
+                            "vendor": "AMD",
+                            "model": "Radeon RX 560 Series",
+                            "vramGiB": 4.0,
+                            "formFactor": "Unknown"
+                        },
+                        "submissionCount": 1,
+                        "value": 15.7,
                         "backend": "Vulkan"
                     }
                 ]
